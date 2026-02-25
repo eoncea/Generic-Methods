@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
 
-        // Test der reverse-Methode mit Strings
+        // Testing the reverse method with strings
         String[] namen = {"Anna", "Bob", "Clara", "David"};
         System.out.println("Original: " + Arrays.toString(namen));
 
@@ -12,13 +12,13 @@ public class Main {
 
         System.out.println("---");
 
-        // Test der sum-Methode mit Integern
+        // Testing the sum method with integers
         Integer[] zahlen = {10, 20, 30, 40};
         double ergebnisInt = GenericUtils.sum(zahlen);
         System.out.println("Array: " + Arrays.toString(zahlen));
         System.out.println("Summe (Integer): " + ergebnisInt);
 
-        // Test der sum-Methode mit Doubles
+        // Testing the sum method with doubles
         Double[] werte = {1.5, 2.5, 3.0};
         double ergebnisDouble = GenericUtils.sum(werte);
         System.out.println("Array: " + Arrays.toString(werte));
